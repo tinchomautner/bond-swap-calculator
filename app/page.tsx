@@ -178,7 +178,7 @@ export default function Home() {
           {/* === Posición actual + selector === */}
           <section className="card">
             <div className="card-title"><span>Posición actual</span>
-              <span className="count">Datos demo · emisores y precios ficticios</span>
+              <span className="count">Vision BUY/HOLD ilustrativa (no es recomendacion)</span>
             </div>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", alignItems: "flex-end" }}>
               <div style={{ flex: "2 1 240px", minWidth: 0 }}>

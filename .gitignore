@@ -3,6 +3,7 @@
 /out
 /.claude
 /scripts
+/publish.ps1
 *.tsbuildinfo
 next-env.d.ts
 .DS_Store
