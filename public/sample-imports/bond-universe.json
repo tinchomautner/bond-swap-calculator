@@ -1,0 +1,14 @@
+[
+  {
+    "isin": "US037833EK80",
+    "ticker": "AAPL 2.65 31",
+    "issuer": "Apple",
+    "coupon": 2.65,
+    "couponFrequency": 2,
+    "maturityDate": "2031-02-08",
+    "cleanPrice": 87.42,
+    "ratingSP": "AA+",
+    "sector": "Technology",
+    "currency": "USD"
+  }
+]
